@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Use explicit white background so some devices don't show a black screen
+         before Flutter draws its first frame. Use @android:color/white for
+         maximum compatibility. -->
+    <item android:drawable="@android:color/white" />
+</layer-list>
